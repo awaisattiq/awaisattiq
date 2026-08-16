@@ -16,7 +16,7 @@
 
 I build cloud-native, enterprise-scale systems — microservices on .NET and Azure, secure third-party integrations, and Dynamics 365 F&O solutions. Over the last few years I've led technical delivery on multi-country digital transformation programs across the **US, Europe, GCC, and Southeast Asia**.
 
-- 🏗️ Currently **Principal Consultant** at **Systems Limited**, leading .NET Core / Azure 
+- 🏗️ Currently **Principal Consultant** at **Systems Limited**, leading .NET Core / Azure delivery
 - 🤖 Working on **MCP servers** and AI-powered chatbots for secure system-to-system and conversational integrations
 - 💳 Deep experience in **payment gateway integrations** — PayMax, PayRow, MyFatoorah, Bank Alfalah, Habib Bank, Adyen, Nodus PayFabric
 - 🏆 Recognized by Systems Limited for integration and payment-connector work on the **Sheikh Zayed Festival (Dubai)** and **Meriton (USA)** project
@@ -63,8 +63,6 @@ I build cloud-native, enterprise-scale systems — microservices on .NET and Azu
 ![MCP](https://img.shields.io/badge/MCP_Servers-000000?style=flat-square)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 
- 
-
 ---
 
 ### What I Work On
@@ -99,15 +97,6 @@ Software Engineer     · eBizlogix                            Dec 2018 — May 2
 - Advanced Web Development Certificate
 - Future Leader Programme
 - General Data Protection Regulation (GDPR)
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=awaisattiq&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=awaisattiq&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
-</p>
 
 ---
 
